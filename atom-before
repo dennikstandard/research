@@ -1,0 +1,59 @@
+Quantum start-up Atom Computing raises $355m at a $5.9bn valuation
+Investors are betting that firms and governments will buy quantum computers before the technology proves profitable
+
+
+
+Atom Computing, an American maker of quantum computers, has raised $355m at a post-money valuation of $5.9bn.1 The round was led by the technology fund USIT. Fidelity International and investment funds at J.P. Morgan joined for the first time. Existing investors Third Point Ventures and DCVC put in money again.2
+
+
+
+It is the company's second big round this year. In June it raised $100m in a round led by Third Point. It also signed a preliminary agreement with the US Department of Commerce for a further $100m for research.3 The firm says that in 2026 it has secured more than $780m in total from investors and government contracts.
+
+
+
+What it actually sells
+
+
+An ordinary computer works with bits, which have a value of zero or one. A quantum computer uses quantum bits, which can handle certain tasks differently and, for suitable problems, much faster. Atom Computing makes them from neutral atoms held in place by laser light.
+
+
+
+The industry's main problem is errors. Quantum bits are fragile, and even slight interference can ruin a calculation. The solution is so-called logical quantum bits. Several physical bits work together so that the others can correct an error in one of them. The firm was the first to pass the threshold of 1,000 physical quantum bits.
+
+
+
+Its first big customer is in Denmark. QuNorth, a joint venture funded by Denmark's state investment fund and the Novo Nordisk Foundation, has ordered a machine called Magne. Atom Computing is to build it together with Microsoft. It is due to have 50 logical and more than 1,200 physical quantum bits and to take on its first tasks around the turn of 2026 and 2027.4
+
+
+
+Why investors are paying now
+
+
+Atom Computing sells computers that customers install on their own premises, not just access over the internet. It will use the money to expand manufacturing, develop software and deliver more systems to companies and governments. According to the firm, interest is coming from organisations in national security, research, energy and industry.
+
+
+
+The state is helping to convince investors too. America's defence research agency has selected Atom Computing for the third stage of its programme that tests who can build a useful quantum computer. It is the only company using neutral-atom technology to advance.
+
+
+
+Gaetano Crupi of USIT said: "We believe fault-tolerant systems will arrive sooner than many realize." The company, however, does not disclose its revenue. The $5.9bn valuation therefore rests mainly on technical progress and a few large contracts, not on documented income.
+
+
+
+What follows
+
+
+This year Atom Computing has combined large private rounds with government contracts. For the first time at this company, big asset managers such as Fidelity and J.P. Morgan are joining, not just specialist venture-capital funds. Their arrival shows that quantum firms are attracting investors beyond a narrow circle of specialists.
+
+
+
+For entrepreneurs, nothing needs to change yet. Nobody is yet selling, at scale, a quantum computer that reliably corrects its own errors. The key signal will be whether the Magne machine in Denmark starts solving real tasks on schedule.
+
+
+
+Sources
+SiliconANGLE. Atom Computing raises $355M to bring capable fault-tolerant quantum computing to the world. https://siliconangle.com/2026/12/08/atom-computing-raises-355m-to-bring-capable-fault-tolerant-quantum-computing-to-the-world/
+The Quantum Insider. Atom Computing Raises $355 Million in Series D Funding at $5.9 Billion Valuation. https://thequantuminsider.com/2026/12/08/atom-computing-raises-355-million-series-d-5-9-billion-valuation/
+The Quantum Insider. Atom Computing Raises More Than $300 Million to Accelerate Deployment of Fault-Tolerant, Neutral-Atom Quantum Computers. https://thequantuminsider.com/2026/06/17/atom-computing-raises-more-than-300-million-to-accelerate-deployment-of-fault-tolerant-neutral-atom-quantum-computers/
+Atom Computing. EIFO and the Novo Nordisk Foundation Acquire the World's Most Powerful Quantum Computer. https://atom-computing.com/eifo-and-the-novo-nordisk-foundation-acquire-the-worlds-most-powerful-quantum-computer/
