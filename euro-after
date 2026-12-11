@@ -1,0 +1,37 @@
+Austrian entrepreneur Jannis Fedoruk-Betschki has built an email service he wants to sell for €1 ($1.10) a month. The software is ready and customers are interested, but he has not launched it. He believes the EU's NIS2 cybersecurity directive could require him to register with regulators in every member state where he has a customer.1
+
+Mr Fedoruk-Betschki runs Magic Pages, a hosting service for blogs built on the Ghost publishing platform. He developed the email service using Stalwart, open-source mail-server software, on servers rented from Hetzner, a German hosting company. In a survey, 23 customers expressed interest in paying €1-3 a month.
+
+The difficulty lies not in running the servers but in complying with the rules that Mr Fedoruk-Betschki believes would apply to them.
+
+NIS2 generally covers companies with at least 50 employees or annual turnover above €10m ($11m). But providers of publicly available electronic communications services are covered regardless of their size.2 Mr Fedoruk-Betschki argues that email falls into this category under the European Electronic Communications Code, which took effect in December 2020.
+
+The distinction matters because NIS2 treats communications providers differently from many other digital businesses. Cloud providers and online marketplaces generally fall under the jurisdiction of the member state where they have their main EU establishment. Communications providers, by contrast, fall under the jurisdiction of each country where they offer their services, as specified in Article 26.3
+
+Magic Pages has customers in 25 EU countries. On Mr Fedoruk-Betschki’s interpretation, launching the email service would mean registering with 25 national authorities and reporting significant cybersecurity incidents in every country where customers are affected. The directive requires an early warning within 24 hours, a fuller notification within 72 hours and a final report within one month.4
+
+A costly address book
+
+The penalties help explain his reluctance. Under NIS2, smaller communications providers can be classified as "important entities". Member states must provide for maximum fines of at least €7m ($7.7m) or 1.4% of worldwide annual turnover, whichever is higher, for breaches of specified cybersecurity obligations.5 Mr Fedoruk-Betschki operates as a sole proprietor and believes that this could expose him to personal liability.
+
+In Austria, he expects to have three months after launching to register. He would also have to prepare a risk assessment and complete cybersecurity training. He estimates that the paperwork would take about a day. Repeating the process across 25 jurisdictions is what concerns him.
+
+His interpretation has not been confirmed by a regulator. He has asked the Austrian Chamber of Commerce to examine it. Nor can he readily establish how competitors comply, because national authorities do not publish lists of registered providers.
+
+That uncertainty matters as much as the administrative work. A small operator must decide whether to launch before knowing precisely which obligations apply, while the potential penalties are large enough to make a mistake expensive.
+
+The result is particularly awkward for a founder trying to offer a European alternative to American technology companies. Most Magic Pages customers currently use Google or Microsoft for email. Mr Fedoruk-Betschki wanted to give them another choice, but believes the rules intended to improve cybersecurity favour companies with the legal staff to manage compliance across Europe.
+
+The European Commission proposed amendments to NIS2 in January 2026. According to Mr Fedoruk-Betschki, they retain the special treatment of communications services, although a separate proposal would introduce a single European entry point for reporting security incidents. That could simplify notifications without removing the need for separate national registrations.
+
+For now, the decisive question is whether national authorities would treat a small, publicly offered email service in the way Mr Fedoruk-Betschki fears. Until he has an answer, his €1 inbox remains ready to use but unavailable to buy.
+
+Jannis Fedoruk-Betschki, "Why I can't sell you a €1 email inbox". Source: https://www.jannis.io/why-i-cant-sell-you-a-eur1-email-inbox/
+
+Springlex, "NIS2 Directive, Article 2". Source: https://www.springlex.eu/en/packages/nis2/nis2-directive/article-2/
+
+Advisera, "NIS 2 Article 26: Jurisdiction and territoriality". Source: https://advisera.com/nis2/jurisdiction-and-territoriality/
+
+European Parliament and Council, "Directive (EU) 2022/2555", December 14th 2022. Source: https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:32022L2555
+
+Springlex, "NIS2 Directive, Article 34". Source: https://www.springlex.eu/en/packages/nis2/nis2-directive/article-34/
