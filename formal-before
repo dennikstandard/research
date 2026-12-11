@@ -1,0 +1,57 @@
+Start-up Formal raises $35m to stop AI agents seeing more than they should
+The round was led by Andreessen Horowitz, and the firm's customers include Cursor, Notion and Lovable
+
+
+
+Formal, an American start-up that controls which corporate data and systems AI agents and people can reach, has raised $35m.1 The round was led by Andreessen Horowitz. Thrive Capital, the accelerator Y Combinator and the fund Definition Capital joined. In total the firm has now raised about $40m.
+
+
+
+Formal is based in San Francisco and has 23 employees. It was founded in 2023 by Mokhtar Bacha, a self-taught French developer who is now 26. At 16 he met Joseph Lubin, a co-founder of the Ethereum cryptocurrency. A year later Lubin hired him at his blockchain company, ConsenSys.
+
+
+
+The problem it solves
+
+
+An AI agent is a program that works with a company's systems on its behalf, on its own. It reads databases, writes code or answers customers. To do real work it needs access to sensitive data. That is where the risk lies: an agent with overly broad access can damage or leak data, by mistake or after an attack.
+
+
+
+Bacha describes the solution as an old principle in a new setting. "Very simple idea: a process, a system, an identity should only have access to what it needs to perform its job," he said. He added that 50 years later the problem of too much access is still unsolved, whether for people or for agents.
+
+
+
+How it works
+
+
+Formal sits between an agent and the systems the agent works with. A client is installed on devices, and an intermediary is placed in front of sensitive systems to check every request. The company manages the rules from a single place. The system can block specific operations, mask sensitive data and keep the agent away from login credentials.2
+
+
+
+According to the firm, its customers include Cursor, Notion, Decagon, Lovable, Asana and the fintech Mercury. Cursor, a popular AI coding tool, handles about 600,000 work sessions a week through Formal, the firm says. Formal does not disclose its revenue.
+
+
+
+Zane Lackey, a partner at Andreessen Horowitz, was previously head of security at Etsy. He singled out the firm's customers: "He's just built a tremendous customer base here, and in a space where it is the absolute choosiest customers."
+
+
+
+What follows
+
+
+The money will go on expanding engineering and sales and on a first office in New York. Investors are not simply buying another security tool. They are betting that once companies let AI agents loose on their data, they will need a place to set what an agent may and may not do.
+
+
+
+For now, Formal's advantage lies in customers who build AI products themselves and deal with security first-hand. The real test will be whether banks, hospitals and large corporations also start using the system at scale.
+
+
+
+For a small company plugging an AI agent into its systems today, there is a practical lesson. An agent should not get the same passwords and access as the person who built it. It should be given only the permissions it really needs for the task.
+
+
+
+Sources
+TechCrunch. A crypto wunderkind raised $35M from a16z, Thrive to solve AI’s fundamental cybersecurity problem. https://techcrunch.com/2026/12/08/a-crypto-wunderkind-raised-35m-from-a16z-thrive-to-solve-ais-fundamental-cybersecurity-problem/
+PR Newswire. Formal Raises $35 Million Series A Led by a16z to Secure AI Agents' Access to Enterprise Data. https://www.prnewswire.com/news-releases/formal-raises-35-million-series-a-led-by-a16z-to-secure-ai-agents-access-to-enterprise-data-302960681.html
