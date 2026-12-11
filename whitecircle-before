@@ -1,0 +1,54 @@
+Paris-based White Circle raises $60m to supervise AI agents
+Investors value the firm at half a billion dollars, seven months after its first round of $11m
+
+
+
+White Circle, a Paris start-up that helps companies control what their artificial-intelligence systems are doing, has raised $60m at a valuation of $500m.1 The round was led by the global investor DST Global. The funds BOND and QuantumLight joined, and existing investors put in money again.
+
+
+
+The firm is growing fast. As recently as May it raised $11m in its first round.2 The new round is more than five times larger than the first. The valuation is not based on revenue, which White Circle does not disclose.
+
+
+
+What the company sells
+
+
+Companies are increasingly deploying AI agents. These are programs that answer customers, read documents and carry out tasks in other systems on their own. White Circle sells a layer that monitors them in real time. The customer sets the rules, and the platform enforces them across prompts, responses, files, images and agents' multi-step tasks.
+
+
+
+The aim is to stop three kinds of problem. The first is harmful or inappropriate output. The second is injected instructions, where an attacker hides a command in a piece of text that persuades the agent to do something else. The third is actions the agent is not authorised to take. The firm also offers attack-testing of systems before they go live.
+
+
+
+Its customers include Lovable, a popular Swedish tool for building apps with AI, as well as firms in finance, education and software. Denis Shilov, the co-founder and chief executive, made his name in 2024. With a single prompt he got around the safety filters of every major language model. Now he sells the opposite service: protection against such attacks. "Every company is about to run on AI, and few can truly see or control what it's doing," he said.
+
+
+
+Where the money will go
+
+
+White Circle will use the money for its own computing capacity, a larger research team and models that check agents' complex tasks while they run. It also wants to extend Halo, an open-source tool that lets companies fine-tune models on their own data and rules.
+
+
+
+The firm is not alone in the market. Its rival Geordie AI raised $30m at a valuation of around $180m. Another competitor, Mindgard, also raised $30m. Investors have therefore paid considerably more for White Circle than for comparable rivals.
+
+
+
+What follows
+
+
+For DST Global it is the second large European AI investment in the space of two days. The day before, it led a $100m round for the Polish start-up Viktor at a valuation of $2bn.3 Capital for European artificial intelligence is thus flowing not only to firms that build AI agents but also to tools meant to keep them under control.
+
+
+
+For a company putting an AI agent in front of customers today, this raises a practical question. Who is responsible for what the agent does, and how can that be checked? White Circle's valuation shows that investors expect a large market for the answer. Whether that expectation is met will become clear only from disclosed revenue and contracts with large customers.
+
+
+
+Sources
+Tech.eu. White Circle raises $60M at a $500M valuation to build a control layer for AI. https://tech.eu/2026/12/08/white-circle-raises-60m-at-a-500m-valuation-to-build-a-control-layer-for-ai/
+Tech Funding News. Paris safety lab White Circle raises $60M at a $500M valuation to police agents. https://techfundingnews.com/white-circle-60m-series-a-dst-global-agent-supervision/
+Tech.eu. Polish AI startup Viktor raises $100M at $2BN valuation. https://tech.eu/2026/12/07/polish-ai-startup-viktor-raises-100m-at-2bn-valuation/
