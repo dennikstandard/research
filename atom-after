@@ -1,0 +1,39 @@
+Atom Computing, an American manufacturer of quantum computers, announced on December 8th that it had raised $355m in Series D funding, valuing the business at $5.9bn after the investment.1 The round was led by United States Innovative Technology (USIT), a venture capital firm specialising in technologies of strategic importance. Fidelity International and J.P. Morgan, both acting on behalf of investment funds, joined for the first time, as did General Innovation. Existing backers Third Point Ventures, Liquid 2 Ventures and DCVC also participated.
+
+In June the company closed a $100m Series C round led by Third Point Ventures.2 A preliminary agreement with the US Department of Commerce was formalised on November 13th, providing for up to $100m in research and development funding.3 Including the latest investment, Atom Computing says it has secured more than $780m in equity financing and US government contracts in 2026 alone.4
+
+Ordinary computers process information using bits, each of which has a value of zero or one. Quantum computers use quantum bits, or qubits, which can combine both states during a calculation. These states can interact like waves, reinforcing or cancelling one another. For certain problems, this could dramatically reduce the time needed to find a solution. Atom Computing uses atoms without an electrical charge as qubits, holding them in place with laser beams.
+
+The difficulty is keeping quantum information intact. Even slight interference can introduce errors. To protect a calculation, several physical qubits are combined to form a logical one, allowing errors to be detected and corrected without destroying the information they encode. In 2023 Atom Computing became the first company to announce a general-purpose quantum system with more than 1,000 physical qubits.5
+
+Its first commercial customer for a computer with logical qubits is in Denmark. QuNorth, a joint venture established by the country’s state-owned export and investment fund and the Novo Nordisk Foundation, ordered a machine called Magne in July 2025.6 Atom Computing is supplying the hardware, while Microsoft is responsible for integrating the software. The system is designed to contain 50 logical qubits encoded in more than 1,200 physical ones.
+
+From promise to performance
+
+Magne is still being assembled in Copenhagen. The original timetable envisaged its first tasks around the turn of 2026 and 2027, but in an update on December 8th QuNorth said it expected the machine to be ready for users in summer 2027.7
+
+Unlike providers that offer computing power exclusively over the internet, Atom Computing supplies equipment that customers can install and operate on their own premises. The new capital will help expand manufacturing capacity, develop software and deliver more systems. The company says it is seeing growing interest from organisations working in national security, scientific research, energy and advanced manufacturing.
+
+The American government is also helping to reduce the technological risks. In October the Defense Advanced Research Projects Agency selected Atom Computing for the third and final stage of a programme assessing whether quantum computers whose computational value exceeds their cost can be built by 2033.8 It is the only participant using neutral-atom technology to have reached this stage.
+
+Gaetano Crupi, a managing director at USIT, said: “We believe fault-tolerant systems will arrive sooner than many realize.” The company did not disclose its revenue in the funding announcement, however. Its valuation therefore reflects expectations of future commercial success rather than publicly documented financial performance.
+
+The arrival of established asset managers such as Fidelity International and J.P. Morgan suggests that the industry is beginning to attract capital from beyond its traditional circle of specialist venture capital firms. Government research contracts and early commercial orders provide a basis for investment even before the technology has demonstrated widespread economic usefulness.
+
+For entrepreneurs hoping to build businesses around quantum computing, the next milestone to watch is in Copenhagen. A machine that has found a buyer must still prove that its calculations are worth paying for.
+
+The Quantum Insider, “Atom Computing Raises $355 Million in Series D Funding at $5.9 Billion Valuation”, December 8th 2026. Source: https://thequantuminsider.com/2026/12/08/atom-computing-raises-355-million-series-d-5-9-billion-valuation/
+
+The Quantum Insider, “Atom Computing Raises More Than $300 Million to Accelerate Deployment of Fault-Tolerant, Neutral-Atom Quantum Computers”, June 17th 2026. Source: https://thequantuminsider.com/2026/06/17/atom-computing-raises-more-than-300-million-to-accelerate-deployment-of-fault-tolerant-neutral-atom-quantum-computers/
+
+US Department of Commerce, “Department of Commerce Announces Finalization of CHIPS R&D Award with Atom Computing Inc.”, November 13th 2026. Source: https://www.nist.gov/system/files/documents/2026/11/13/Atom%20Computing%20CHIPS%20Press%20Release.pdf
+
+Atom Computing, “Atom Computing Raises $355 Million Series D at a $6 Billion Post-Money Valuation Following Record Year of Commercial and Technical Milestones”, December 8th 2026. Source: https://atom-computing.com/atom-computing-raises-355-million-series-d-at-a-6-billion-post-money-valuation-following-record-year-of-commercial-and-technical-milestones/
+
+SiliconANGLE, “Atom Computing raises $355M to bring capable fault-tolerant quantum computing to the world”, December 8th 2026. Source: https://siliconangle.com/2026/12/08/atom-computing-raises-355m-to-bring-capable-fault-tolerant-quantum-computing-to-the-world/
+
+Atom Computing, “EIFO and the Novo Nordisk Foundation Acquire the World’s Most Powerful Quantum Computer”, July 17th 2025. Source: https://atom-computing.com/eifo-and-the-novo-nordisk-foundation-acquire-the-worlds-most-powerful-quantum-computer/
+
+QuNorth, “2026 in review: Preparing Magne and future users”, December 8th 2026. Source: https://qunorth.com/news/2026-in-review-preparing-magne-and-future-users
+
+Defense Advanced Research Projects Agency, “Four more teams enter Quantum Benchmarking Initiative’s final stage”, October 7th 2026. Source: https://www.darpa.mil/news/2026/four-more-teams-enter-quantum-benchmarking-initiative-final-stage
