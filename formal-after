@@ -1,0 +1,29 @@
+Formal, a San Francisco-based cybersecurity startup, announced on December 8th that it had raised $35m in a Series A round led by the American venture capital firm Andreessen Horowitz.1 Other participants included Thrive Capital, the accelerator Y Combinator and the investment fund Definition Capital. The deal brings total financing to about $40m, according to Formal’s founder.
+
+Mokhtar Bacha, a 26-year-old self-taught French developer, set up the company in 2023. At 16 he met Joseph Lubin, a cofounder of Ethereum, the blockchain network. A year later Mr Lubin hired him at ConsenSys. Formal now employs 23 people, according to Mr Bacha.
+
+An artificial intelligence agent is a program that can act on a company’s behalf, from writing code to answering customer enquiries. To do so, it often needs permission to retrieve sensitive information or make changes to internal systems. If those rights are too broad, a mistake or an attack can expose or damage data unrelated to the task.
+
+Mr Bacha’s approach rests on the principle of least privilege, a concept in computer security dating back to the 1970s. “Very simple idea: a process, a system, an identity should only have access to what it needs to perform its job,” he told TechCrunch.
+
+Yet enforcing that principle remains difficult. A member of a support team, for instance, might be granted access to an entire database because a security administrator cannot know in advance which records will be needed. Autonomous software can inherit those same privileges while performing thousands of operations at a speed no human could match.
+
+Permission with precision
+
+Formal places a programmable intermediary, known as a proxy, between users or agents and the resources they need.2 Software installed on employee devices or in cloud environments monitors outgoing connections, while a separate component protects internal systems. Security teams can set rules centrally and apply them to individual requests, blocking particular operations and concealing sensitive information. For supported connections, the proxy also supplies login credentials without revealing them to users or agents.
+
+According to Andreessen Horowitz, Formal’s technology has enabled cloud-based agents at Cursor, a popular coding platform, to work with previously restricted internal resources.3 The startup puts the weekly number of sessions handled there at about 600,000 and lists Notion, Decagon, Lovable, Asana and the financial technology company Mercury among its other customers. Revenue figures were not included in the funding announcement.
+
+Zane Lackey, a partner at Andreessen Horowitz and former head of security at the online marketplace Etsy, was particularly impressed by the calibre of Formal’s customers. Speaking of Mr Bacha, he told TechCrunch: “He’s just built a tremendous customer base here, and in a space where it is the absolute choosiest customers.”
+
+The new capital will allow Formal to recruit engineers and sales staff, accelerate product development, expand its San Francisco headquarters and open its first office in New York. The investment reflects a growing commercial need: as businesses delegate more decisions to autonomous software, security measures must govern not just who enters a system but what happens once they are inside.
+
+For now, Formal’s advantage lies in attracting customers that develop artificial intelligence products themselves and understand the associated risks first-hand. The next test will be whether banks, hospitals and large companies also adopt its technology on a wide scale.
+
+For founders introducing autonomous software into their own businesses, the practical lesson is already clear. An agent should inherit its task, not the full privileges of the person who assigned it.
+
+TechCrunch, “A crypto wunderkind raised $35M from a16z, Thrive to solve AI’s fundamental cybersecurity problem”, December 8th 2026. Source: https://techcrunch.com/2026/12/08/a-crypto-wunderkind-raised-35m-from-a16z-thrive-to-solve-ais-fundamental-cybersecurity-problem/
+
+PR Newswire, “Formal Raises $35 Million Series A Led by a16z to Secure AI Agents' Access to Enterprise Data”, December 8th 2026. Source: https://www.prnewswire.com/news-releases/formal-raises-35-million-series-a-led-by-a16z-to-secure-ai-agents-access-to-enterprise-data-302960681.html
+
+Andreessen Horowitz, “Investing in Formal”, December 8th 2026. Source: https://a16z.com/announcement/investing-in-formal/
