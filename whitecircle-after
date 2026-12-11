@@ -1,0 +1,43 @@
+White Circle, a Paris-based startup developing software to supervise artificial intelligence systems, announced on December 8th that it had raised $60m in Series A funding.1 The round was led by the international venture capital firm DST Global Partners, with participation from Bond and QuantumLight. Returning investors included Abstract, Saga VC, SV Angel and BoxGroup.
+
+Less than seven months earlier, White Circle had secured $11m in seed funding led by Hummingbird Ventures.2 The latest investment is more than five times that sum, valuing the business at half a billion dollars. The company did not disclose its revenue in the funding announcement.
+
+As businesses move beyond chatbots to autonomous agents – programs that can answer customer enquiries, read documents and carry out tasks without constant human supervision – the nature of the security problem changes. Checking what a program says is no longer enough when it can also take actions that affect a business and its customers.
+
+White Circle allows companies to define rules governing what their agents can say and do. Its software checks instructions, responses, files and images, as well as entire sequences of actions, while tasks are being carried out. It is designed to prevent harmful content, block unauthorised operations and detect attempts to manipulate an agent through instructions concealed in seemingly innocent material, such as a document it has been asked to read. Customers can also test their applications for weaknesses before making them available to users.
+
+Among them is Lovable, the Swedish platform that enables people to build applications by describing what they want in ordinary language. White Circle’s technology allows Lovable to change the underlying artificial intelligence models without having to rebuild its security mechanisms each time.3 The startup also serves businesses in financial technology, education and software development.
+
+Denis Shilov, White Circle’s 26-year-old cofounder and chief executive, came to prominence in 2024 after demonstrating how the safety filters of leading language models could be circumvented. Anthropic subsequently invited him to test its own models for vulnerabilities.4 He went on to establish the company with Elena Iumagulova, its head of design. “Every company is about to run on AI, and few can truly see or control what it’s doing,” Mr Shilov said.5
+
+The economics of supervision
+
+White Circle plans to spend the new capital on dedicated computing capacity and additional researchers and engineers. Its aim is to develop models capable of checking increasingly complex operations in a fraction of a second. Speed matters: safeguards that noticeably slow down an application risk frustrating the very people they are intended to protect.
+
+The firm also intends to extend Halo, an open-source framework it released in September, to support a wider range of models.6 The technology enables developers to adapt existing software to their own data and requirements, helping them address undesirable behaviour during training rather than relying exclusively on checks once a system is in use.
+
+Competition is intensifying. Geordie AI, a London-based specialist in agent security, raised $30m in May, at a valuation that Fortune estimated at about $180m on the basis of British company filings.7 8 In August another competitor, Mindgard, closed a Series A round of the same size.9 White Circle has attracted twice as much capital in its corresponding round as either rival, although the figures alone tell us little about their relative commercial performance.
+
+The investment also illustrates the two sides of DST Global’s interest in European artificial intelligence. On December 7th the group led a $100m funding round for Viktor, a Polish developer of virtual employees, valuing it at $2bn.10 Money is flowing both to startups seeking to automate work and to those attempting to contain the associated risks.
+
+For founders introducing autonomous agents into their businesses, the challenge is to retain oversight without sacrificing the efficiency that makes the technology attractive in the first place. White Circle’s commercial success will depend on whether it can make supervision effective enough to justify its cost. Companies want to automate work, not create another layer of work to supervise it.
+
+Tech.eu, “White Circle raises $60M at a $500M valuation to build a control layer for AI”, December 8th 2026. Source: https://tech.eu/2026/12/08/white-circle-raises-60m-at-a-500m-valuation-to-build-a-control-layer-for-ai/
+
+Tech Funding News, “Paris safety lab White Circle raises $60M at a $500M valuation to police agents”, December 8th 2026. Source: https://techfundingnews.com/white-circle-60m-series-a-dst-global-agent-supervision/
+
+White Circle, “How Lovable built a real-time AI control layer with White Circle”, July 15th 2026. Source: https://whitecircle.com/case-study/lovable
+
+Wired, “An Ex-Anthropic Researcher Wants to Fix AI’s Broken Safety Testing”, December 8th 2026. Source: https://www.wired.com/story/an-ex-anthropic-researcher-wants-to-fix-ais-broken-safety-testing/
+
+Business Wire, “White Circle Raises $60 Million to Build Real-Time Supervision for AI Agents”, December 8th 2026. Source: https://www.businesswire.com/news/home/20261208520276/en/
+
+White Circle, “Halo: Frontier-Lab Training for Everyone”, September 2026. Source: https://whitecircle.com/research/halo
+
+Geordie AI, “Geordie Raises $30M to Help Enterprises Securely Adopt Agentic AI at Scale”, May 28th 2026. Source: https://www.geordie.ai/resources/geordie-raises-30m-to-help-enterprises-securely-adopt-agentic-ai-at-scale/
+
+Fortune, “Exclusive: Geordie AI raises $30 million Series A to be ‘air traffic control’ for your company’s AI agents”, May 28th 2026. Source: https://fortune.com/2026/05/28/geordie-security-governance-ai-agents/
+
+Mindgard, “Mindgard Raises $30M Series A”, August 12th 2026. Source: https://mindgard.io/blog/mindgard-raises-30m-series-a
+
+Tech.eu, “Polish AI startup Viktor raises $100M at $2BN valuation”, December 7th 2026. Source: https://tech.eu/2026/12/07/polish-ai-startup-viktor-raises-100m-at-2bn-valuation/
