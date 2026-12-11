@@ -1,0 +1,65 @@
+A founder holds back a €1 email inbox, deterred by European cybersecurity rules
+
+Under his reading, a small email provider would have to register in every EU country where it has a customer
+
+
+
+Austrian entrepreneur Jannis Fedoruk-Betschki has an email inbox ready to sell for one euro a month, but he has not started selling it.1 By his reading, the EU's NIS2 cybersecurity directive would classify him as a telecoms operator. He would then have to register and report security incidents in every country where he has a customer.
+
+
+
+Fedoruk-Betschki runs Magic Pages, a hosting service for blogs built on the Ghost platform. He built the inbox on servers rented from the German company Hetzner, using the open-source mail server software Stalwart. Customers were interested: in a survey, 23 of them said they would pay between one and three euros a month.
+
+
+
+Company size does not matter
+
+
+NIS2 normally applies to companies with at least 50 employees or turnover above €10 million. For providers of publicly available electronic communications services, however, it applies regardless of size.2 According to Fedoruk-Betschki, email has counted as such a service since December 2020, when the new European Electronic Communications Code took effect.
+
+
+
+The second catch is who supervises such a company. Some digital services, such as cloud providers or online marketplaces, fall under the country of their main establishment in the EU. For telecoms services the directive says the opposite: they fall under every member state in which they provide their services.3
+
+
+
+Magic Pages has customers in 25 EU countries. Fedoruk-Betschki therefore counts on 25 registrations and 25 authorities to which he would have to report incidents. An early warning must be sent within 24 hours, a fuller notification within 72 hours and a final report within a month.4
+
+
+
+Fines in the millions for one person
+
+
+The risk is not symbolic. Under Austrian law, a small company would count as a so-called important entity. Under the directive, such entities face fines with a ceiling of at least €7 million or 1.4% of worldwide turnover for breaching security and reporting obligations.5 Fedoruk-Betschki trades as a sole proprietor, so he says he would be personally liable.
+
+
+
+In Austria he would have to register within three months of launching the service, draw up a risk analysis and complete cybersecurity training. He estimates the paperwork itself at one day. The problem, as he sees it, is that he would have to repeat it in every country.
+
+
+
+This is his interpretation, not a ruling by an authority. He has asked the Austrian Chamber of Commerce to check his reading of the law. He also points out that the authorities do not publish who has registered, so there is no way to check how competitors handle it.
+
+
+
+An advantage for the big players
+
+
+The outcome is paradoxical. Fedoruk-Betschki wanted to offer his clients a European alternative, because most of them use email from Google or Microsoft. Rules meant to protect security thus, in his view, favour companies with legal departments.
+
+
+
+In January the European Commission proposed amendments to the directive. According to Fedoruk-Betschki, they keep the exception for telecoms services, but a separate proposal would create a single European entry point for incident reporting. That would save some of the reporting, but not the registrations in individual countries.
+
+
+
+Anyone in Europe building a product that carries messages between people should check these rules before launch, not after. What will matter is how national authorities interpret the notion of a publicly available communications service for small companies.
+
+
+
+Sources
+Jannis Fedoruk-Betschki. Why I can't sell you a €1 email inbox. https://www.jannis.io/why-i-cant-sell-you-a-eur1-email-inbox/
+Springlex. NIS2 Directive, Article 2. https://www.springlex.eu/en/packages/nis2/nis2-directive/article-2/
+Advisera. NIS 2 Article 26: Jurisdiction and territoriality. https://advisera.com/nis2/jurisdiction-and-territoriality/
+EUR-Lex. Directive (EU) 2022/2555 of the European Parliament and of the Council of 14 December 2022 (NIS 2 Directive). https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:32022L2555
+Springlex. NIS2 Directive, Article 34. https://www.springlex.eu/en/packages/nis2/nis2-directive/article-34/
